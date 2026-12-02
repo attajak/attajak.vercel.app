@@ -568,26 +568,26 @@ editor = "vscode"
 enable = true
 Twitter = true
 Facebook = true
-Linkedin = false
-Whatsapp = false
+Linkedin = true
+Whatsapp = true
 Pinterest = false
-Tumblr = false
+Tumblr = true
 HackerNews = false
-Reddit = false
+Reddit = true
 VK = false
 Buffer = false
 Xing = false
-Line = false
+Line = true
 Instapaper = false
 Pocket = false
 Flipboard = false
 Weibo = true
-Myspace = false
-Blogger = false
+Myspace = true
+Blogger = true
 Baidu = false
 Odnoklassniki = false
-Evernote = false
-Skype = false
+Evernote = true
+Skype = true
 Trello = false
 Mix = false
 
@@ -830,9 +830,9 @@ issue_tpl = "title=[BUG]%20{title}&body=|Field|Value|%0A|-|-|%0A|Title|{title}|%
 # Whether to enable PWA support.
 pwa = true
 # App name used for home screen and manifest (falls back to site title).
-name = "Attajak"
+name = "Attajak Janrak"
 # Optional short name for the manifest (falls back to name).
-short_name = ""
+short_name = "Attajak"
 # Whether to omit favicon resource links.
 no_favicon = false
 # Modern SVG favicon to use in place of older style .png and .ico files.
@@ -986,9 +986,9 @@ reverse = false
 [footer]
 enable = true
 # Whether to show the site brand (logo/avatar and title).
-brand = false
+brand = true
 # Whether to show social links in the footer.
-social = false
+social = true
 # Whether to show copyright info.
 copyright = true
 # Whether to show the author.
@@ -1066,7 +1066,7 @@ max_count = 10
 enable = true
 # First day of the week.
 # Available values: ["monday", "sunday"]
-first_day_of_week = "sunday"
+first_day_of_week = "monday"
 # Whether to show contribution statistics (longest/current streak).
 stats = true
 # Metric used to calculate contribution intensity.
@@ -1098,7 +1098,7 @@ orderby = "name"
 [home.profile]
 enable = true
 # Whether to show profile and content only in the first home page.
-only_first_page = false
+only_first_page = true
 # Gravatar email for preferred avatar in home page.
 gravatar_email = "janrak@gmail.com"
 # URL of avatar shown in home page, default is author's avatar.
@@ -1418,7 +1418,7 @@ enable = true
 # Available values: ["cravatar.cn", "gravatar.loli.net", ...]
 host = "www.gravatar.com"
 # Available values: ["", "mp", "identicon", "monsterid", "wavatar", "retro", "blank", "robohash"]
-style = "retro"
+style = "robohash"
 
 # Back to top.
 [back_to_top]
@@ -1484,6 +1484,7 @@ expand_file_tree = false
 # Depends on open custom blocks https://fixit.lruihao.cn/references/blocks/.
 [custom_partials]
 head = [
+  "inject/component-projects.html",
   "inject/fixit-docs-bookmark.html",
   "inject/shortcode-rewards.html"
 ]
@@ -1498,7 +1499,6 @@ assets = [
   "inject/cmpt-flyfish.html",
   "inject/cmpt-mdevtools.html",
   "inject/cmpt-translate.html",
-  "inject/component-projects.html",
   "inject/santa-hat.fixit.html",
   "inject/shortcode-caniuse.html"
 ]
@@ -1640,11 +1640,11 @@ ignoreTag = []
 detectLocalLanguage = false
 cdn = ""
 
-[projectsAdapters]
+[projects_adapters]
 enable = true
 onlyPublic = true
 categories = []
 collections = []
 ignoreList = []
-[projectsAdapters.params]
+[projects_adapters.params]
 hiddenFromHomePage = true
