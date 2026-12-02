@@ -4,8 +4,7 @@
 # -------------------------------------------------------------------------------------
 
 [hugoVersion]
-min = "0.161.0"
+min = "0.166.0"
 
 [[imports]]
 path = "github.com/hugo-fixit/fixit-bundle"
-version = "v1.6.9"

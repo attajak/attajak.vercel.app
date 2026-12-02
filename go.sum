@@ -12,6 +12,8 @@ github.com/hugo-fixit/component-projects v1.10.0 h1:PCGSLvOXr+bef/3jnElZ9VUMdk54
 github.com/hugo-fixit/component-projects v1.10.0/go.mod h1:nXW0R37REwpfwUD1I4RtB5QW71vw66nRyB9uEpYxr+c=
 github.com/hugo-fixit/fixit-bundle v1.6.9 h1:AdV0L2GTaD1/UxxFQkAt6Pa6zBi9VtOHeZQugR9Ucx0=
 github.com/hugo-fixit/fixit-bundle v1.6.9/go.mod h1:cleDXTI5zSNAwXjoCsjoGWVfpCjMheVWd8MTtb4K2cQ=
+github.com/hugo-fixit/fixit-bundle v1.9.1 h1:kby67wa8ROR5yXdOzX1YEdYmgwLUICogElK/EGQgA8Y=
+github.com/hugo-fixit/fixit-bundle v1.9.1/go.mod h1:mQeXG0xiOa7uu4NSoXMIHlMPEZK4fErpLG3pOV6nB9Y=
 github.com/hugo-fixit/hugo-atom-feed v1.3.1 h1:zR27plOr4DJEwK8amHdzVthoQLTb6truUYWLDRVDRXY=
 github.com/hugo-fixit/hugo-atom-feed v1.3.1/go.mod h1:VL3kInxTH5EL+XjEhpo0ZW44fDhq6TI0qlKTFihg5hk=
 github.com/hugo-fixit/hugo-json-feed v1.4.0 h1:9H1RxMnjIlCRun6QFZ/4lPaTeuGc3LAkJEnMOpOeOsk=
