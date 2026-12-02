@@ -1,24 +1,36 @@
 - title: Jekyll
-  description: GitHub Pages
+  description: Ruby Jekyll
+  # whether to enable content adapters for this group
   contentAdapters: true
+  params:
+    hidden_from_home_page: true
   categories:
     - Jekyll
   collections:
-    - Static Site Generators
-  totalStars: true # whether to count total stars
+    - Static site generators
+  # whether to count total stars
+  totalStars: true
+  # Order by, optional values: ['default', 'name', 'star', 'fork']
+  orderby: default
+  # Order of repos, optional values: ['asc', 'desc']
+  order: asc
   repos:
     - attajak/attajak.github.io
     - attajak/blog
+
 - title: Hugo
-  description: Hugo static site generators
+  description: Go Hugo
   contentAdapters: true
+  params:
+    hidden_from_home_page: true
   categories:
     - Hugo
   collections:
-    - Static Site Generators
+    - Static site generators
   totalStars: true
+  orderby: defualt
+  order: asc
   repos:
     - attajak/attajak.web.app
     - attajak/attajak.pages.dev
     - attajak/attajak.vercel.app
-    - attajak/hugo-blox-blog

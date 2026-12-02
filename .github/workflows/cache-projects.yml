@@ -2,7 +2,7 @@ name: Cache Projects Data
 
 on:
   schedule:
-    - cron: '0 0 1 * *'
+    - cron: '0 0 * * *'
   workflow_dispatch:
 
 permissions:
@@ -43,7 +43,7 @@ jobs:
               langs="$langs"$'\n'"$lang"
             fi
           done
-          repos=$(echo "$repos" | sort -u | grep -v '^$' | grep -Ev '^(Lruihao/hugo-blog|hugo-fixit/docs)$' || true)
+          repos=$(echo "$repos" | sort -u | grep -v '^$' || true)
           langs=$(echo "$langs" | sort -u | grep -v '^$' || true)
           echo "$repos" > /tmp/repos.txt
           echo "$langs" > /tmp/langs.txt

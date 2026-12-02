@@ -1617,6 +1617,27 @@ enable = false
 # Check for updates.
 c4u = false
 
+# Content adapters config for component projects
+# https://github.com/hugo-fixit/component-projects
+[projects_adapters]
+enable = true
+# Whether to show only public repos
+only_public = true
+# Default categories and collections
+categories = []
+collections = []
+# Ignore repos in the ignore list
+ignore_list = []
+
+[projects_adapters.params]
+hidden_from_home_page = true
+hidden_from_feed = true
+
+[projects_adapters.params.post_chat]
+upload_web = true
+[projects_adapters.params.post_summary]
+enable = true
+
 # FixIt component (fixit-bundle)
 # cmpt-flyfish
 [flyfish]
@@ -1639,12 +1660,3 @@ ignoreClass = []
 ignoreTag = []
 detectLocalLanguage = false
 cdn = ""
-
-[projects_adapters]
-enable = true
-onlyPublic = true
-categories = []
-collections = []
-ignoreList = []
-[projects_adapters.params]
-hiddenFromHomePage = true
