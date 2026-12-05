@@ -72,4 +72,7 @@ mainSections = ["posts"]
 #     "warning-home-page-is-leaf-bundle" - home page treated as a leaf bundle
 #     "warning-partial-superfluous-prefix" - superfluous "partials/" prefix in partial call
 #     "warning-rendershortcodes-in-html" - .RenderShortcodes detected inside HTML block
-ignoreLogs = ["error-get-remote-json"]
+ignoreLogs = [
+  "error-get-gh-repo",
+  "error-get-remote-json",
+]
