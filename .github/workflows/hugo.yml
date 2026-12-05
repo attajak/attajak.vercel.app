@@ -22,8 +22,13 @@ on:
       - 'static/**'
       - 'themes/**'
       - 'go.*'
-      - 'package.json'
+      - 'hugo.*'
+      - 'config.*'
   pull_request:
+  workflow_run:
+    workflows: ['Update modules']
+    types:
+      - completed
   workflow_dispatch:
 permissions:
   contents: read
@@ -130,6 +135,7 @@ jobs:
           hugo build \
             --gc \
             --minify \
+            --logLevel info \
             --baseURL "${{ steps.pages.outputs.base_url }}/" \
             --cacheDir "${{ runner.temp }}/.cache/hugo"
 
